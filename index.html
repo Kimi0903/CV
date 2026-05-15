@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV | Ingeniera en Desarrollo de Software y Gestión</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Decorative floating elements -->
+    <canvas id="particles-canvas"
+        style="position:fixed; top:0; left:0; width:100vw; height:100vh; z-index:-1; pointer-events:none;"></canvas>
+    <div class="shape shape-1 parallax" data-speed="2"></div>
+    <div class="shape shape-2 parallax" data-speed="-1.5"></div>
+    <div class="shape shape-3 parallax" data-speed="1"></div>
+    <div class="glow-cursor"></div>
+
+    <div class="lang-switcher">
+        <button id="lang-es" class="lang-btn active">ES</button>
+        <button id="lang-en" class="lang-btn">EN</button>
+    </div>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="profile-placeholder reveal-element">
+                <div class="ring"></div>
+                <div class="ring ring-2"></div>
+            </div>
+            <h1 class="reveal-element delay-1"><span class="typing-text"></span><span class="cursor">|</span></h1>
+            <p class="reveal-element delay-2">Especialista en desarrollo, hardware, redes y soluciones tecnológicas
+                integrales.</p>
+            <div class="social-links reveal-element delay-3">
+                <a href="https://github.com/Kimi0903" class="icon-link" aria-label="GitHub"><i
+                        class="fab fa-github"></i></a>
+                <a href="#" class="icon-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:kimberlpena@gmail.com" class="icon-link" aria-label="Email"><i
+                        class="fas fa-envelope"></i></a>
+            </div>
+            <a href="#about" class="scroll-down reveal-element delay-4" aria-label="Scroll down">
+                <span>Descubre Más</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title reveal-element">Sobre <span class="highlight">Mí</span></h2>
+                <div class="glass-card about-card reveal-element delay-1">
+                    <p>Soy <strong>Ingeniera en Desarrollo de Software y Gestión</strong> y <strong>Técnico Superior Universitario</strong>, contando con dos títulos que respaldan mi formación. Orgullosamente egresada de la <strong>Universidad Tecnológica de Puebla</strong>, aporto <strong>más de 1 año y medio de experiencia</strong> profesional en el sector.</p>
+                    <p style="margin-top: 15px;">Me apasiona la tecnología en todas sus capas: desde el <strong>diseño y desarrollo de aplicaciones</strong> hasta la implementación de infraestructuras de red y hardware. Combino la lógica estructurada del código con la precisión técnica para ofrecer soluciones integrales, estéticas y 100% funcionales.</p>
+                    <p style="margin-top: 15px;">Te invito a explorar mi código y conocer más sobre mi trabajo visitando mi <strong>portafolio en GitHub</strong> (el enlace se encuentra en la parte superior, en la sección de inicio).</p>
+                    <blockquote class="personal-quote">
+                        "Siempre hay algo nuevo que aprender en nuestra área que enriquezca nuestra carrera o sume a nuestra experiencia; uno nunca sabe el día que ocupemos lo aprendido."
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title reveal-element">Áreas de <span class="highlight">Experiencia</span></h2>
+
+                <div class="skills-grid">
+                    <!-- Desarrollo Frontend & Movil -->
+                    <div class="glass-card skill-card reveal-element delay-1 parallax" data-speed="0.5">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-mobile-screen-button skill-icon"></i>
+                        </div>
+                        <h3>Frontend & Móvil</h3>
+                        <p>Diseño de interfaces <strong>aesthetic</strong>, intuitivas y de alto rendimiento utilizando
+                            <strong>Flutter</strong> y <strong>React Native</strong>.
+                        </p>
+                    </div>
+
+                    <!-- Backend & BD -->
+                    <div class="glass-card skill-card reveal-element delay-2 parallax" data-speed="-0.3">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-database skill-icon"></i>
+                        </div>
+                        <h3>Bases de Datos</h3>
+                        <p>Gestión eficiente, despliegue y control de la información estructurada dominando motores como
+                            <strong>MySQL</strong> y entornos <strong>XAMPP</strong>.
+                        </p>
+                    </div>
+
+                    <!-- Hardware / Redes -->
+                    <div class="glass-card skill-card reveal-element delay-3 parallax" data-speed="0.4">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-network-wired skill-icon"></i>
+                        </div>
+                        <h3>Cableado UTP & Ponchado</h3>
+                        <p>Instalación de cableado estructurado UTP y ponchado de cables asegurando conexiones y
+                            transmisiones óptimas en la red.</p>
+                    </div>
+
+                    <div class="glass-card skill-card reveal-element delay-4 parallax" data-speed="-0.4">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-shield-alt skill-icon"></i>
+                        </div>
+                        <h3>Cámaras de Seguridad</h3>
+                        <p>Diseño de redes de vigilancia, conexiones de cámaras CCTV e IP, y configuración de sistemas
+                            de monitoreo continuo.</p>
+                    </div>
+
+                    <div class="glass-card skill-card reveal-element delay-5 parallax" data-speed="0.5">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-microchip skill-icon"></i>
+                        </div>
+                        <h3>Mantenimiento de PC</h3>
+                        <p>Mantenimiento preventivo y correctivo de computadoras. Diagnóstico de hardware, limpieza y
+                            optimización de rendimiento general.</p>
+                    </div>
+
+                    <div class="glass-card skill-card reveal-element delay-6 parallax" data-speed="-0.5">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-users skill-icon"></i>
+                        </div>
+                        <h3>Trabajo en Equipo</h3>
+                        <p>Facilidad para colaborar en grupos multidisciplinarios, con excelente actitud para el
+                            aprendizaje continuo. Conocimientos de inglés básico técnico y conversacional.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title reveal-element">Ponte en <span class="highlight">Contacto</span></h2>
+                <div class="glass-card contact-card reveal-element delay-1">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-paper-plane skill-icon"></i>
+                    </div>
+                    <h3>Hablemos</h3>
+                    <p>¿Tienes un proyecto en mente, buscas asesoría técnica o quieres colaborar? Envíame un correo y
+                        nos pondremos en contacto.</p>
+                    <a href="mailto:kimberlpena@gmail.com" class="contact-email">kimberlpena@gmail.com</a>
+                    
+                    <div class="download-cv-container" style="margin-top: 40px; padding-top: 30px; border-top: 1px solid rgba(255, 255, 255, 0.05); width: 100%;">
+                        <p style="margin-bottom: 15px; font-size: 0.95rem;" class="download-desc">O si prefieres, puedes guardar una copia de mi currículum completo:</p>
+                        <button id="download-btn-action" class="download-btn" style="cursor: pointer;">
+                            <i class="fas fa-file-pdf"></i> <span class="download-text">Descargar CV en PDF</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container reveal-element">
+            <div class="footer-content">
+                <p>&copy; 2026 - Ingeniera en Desarrollo de Software y Gestión.</p>
+                <div class="footer-line"></div>
+                <p class="footer-sub">Diseñado con elegancia e innovación.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
